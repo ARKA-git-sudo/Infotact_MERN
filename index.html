@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernCommerce - Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-8">
+                    <a href="index.html" class="text-xl font-bold text-indigo-600 tracking-tight flex items-center gap-2">
+                        <i class="fa-solid to-indigo-600 fa-bag-shopping"></i> ShopSphere
+                    </a>
+                    <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                        <a href="index.html" class="text-indigo-600">Home</a>
+                        <a href="products.html" class="hover:text-indigo-600 transition">Shop</a>
+                        <a href="search.html" class="hover:text-indigo-600 transition">Search</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="cart.html" class="relative p-2 text-slate-600 hover:text-indigo-600 transition">
+                        <i class="fa-solid fa-cart-shopping text-xl"></i>
+                        <span class="absolute top-0 right-0 bg-indigo-600 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6">Elevate Your Everyday Style</h1>
+            <p class="text-lg sm:text-xl text-slate-300 mb-8 max-w-2xl mx-auto">Discover premium curated collections designed for modern living. Quality materials meets timeless design.</p>
+            
+            <form action="search.html" class="max-w-md mx-auto flex items-center bg-white p-2 rounded-xl shadow-lg">
+                <i class="fa-solid fa-magnifying-glass text-slate-400 ml-3 mr-2"></i>
+                <input type="text" placeholder="Search products, brands, categories..." class="w-full bg-transparent border-0 text-slate-800 focus:outline-none placeholder-slate-400 text-sm py-2">
+                <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition whitespace-nowrap">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex items-center justify-between mb-8">
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900">Browse by Category</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+            <div class="group relative bg-white border border-slate-200 rounded-xl p-6 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 text-xl mx-auto mb-4 group-hover:bg-indigo-600 group-hover:text-white transition">
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+                <h3 class="font-semibold text-slate-800">Electronics</h3>
+                <p class="text-xs text-slate-500 mt-1">120+ Products</p>
+            </div>
+            <div class="group relative bg-white border border-slate-200 rounded-xl p-6 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 text-xl mx-auto mb-4 group-hover:bg-indigo-600 group-hover:text-white transition">
+                    <i class="fa-solid fa-shirt"></i>
+                </div>
+                <h3 class="font-semibold text-slate-800">Apparel</h3>
+                <p class="text-xs text-slate-500 mt-1">450+ Products</p>
+            </div>
+            <div class="group relative bg-white border border-slate-200 rounded-xl p-6 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 text-xl mx-auto mb-4 group-hover:bg-indigo-600 group-hover:text-white transition">
+                    <i class="fa-solid fa-couch"></i>
+                </div>
+                <h3 class="font-semibold text-slate-800">Home Living</h3>
+                <p class="text-xs text-slate-500 mt-1">85+ Products</p>
+            </div>
+            <div class="group relative bg-white border border-slate-200 rounded-xl p-6 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 text-xl mx-auto mb-4 group-hover:bg-indigo-600 group-hover:text-white transition">
+                    <i class="fa-solid fa-dumbbell"></i>
+                </div>
+                <h3 class="font-semibold text-slate-800">Fitness</h3>
+                <p class="text-xs text-slate-500 mt-1">60+ Products</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mb-16">
+        <div class="flex items-center justify-between mb-8">
+            <div>
+                <h2 class="text-2xl font-bold tracking-tight text-slate-900">Featured Products</h2>
+                <p class="text-sm text-slate-500 mt-1">Our top trending picks this week.</p>
+            </div>
+            <a href="products.html" class="text-sm font-semibold text-indigo-600 hover:text-indigo-700 flex items-center gap-1">
+                View all <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white border border-slate-200 rounded-xl overflow-hidden group hover:shadow-lg transition">
+                <a href="details.html" class="block aspect-square w-full bg-slate-100 relative">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-2.5 py-1 rounded-md">Hot</span>
+                </a>
+                <div class="p-5">
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-1">Electronics</p>
+                    <a href="details.html" class="font-bold text-slate-800 hover:text-indigo-600 transition line-clamp-1 block mb-2">Premium Wireless Headphones</a>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-extrabold text-slate-900">$299.00</span>
+                        <a href="cart.html" class="p-2.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white rounded-lg transition">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl overflow-hidden group hover:shadow-lg transition">
+                <a href="details.html" class="block aspect-square w-full bg-slate-100">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <div class="p-5">
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-1">Accessories</p>
+                    <a href="details.html" class="font-bold text-slate-800 hover:text-indigo-600 transition line-clamp-1 block mb-2">Minimalist Analog Watch</a>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-extrabold text-slate-900">$149.00</span>
+                        <a href="cart.html" class="p-2.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white rounded-lg transition">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl overflow-hidden group hover:shadow-lg transition">
+                <a href="details.html" class="block aspect-square w-full bg-slate-100">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <div class="p-5">
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-1">Apparel</p>
+                    <a href="details.html" class="font-bold text-slate-800 hover:text-indigo-600 transition line-clamp-1 block mb-2">Athletic Running Shoes</a>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-extrabold text-slate-900">$89.00</span>
+                        <a href="cart.html" class="p-2.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white rounded-lg transition">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl overflow-hidden group hover:shadow-lg transition">
+                <a href="details.html" class="block aspect-square w-full bg-slate-100">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=600&q=80" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </a>
+                <div class="p-5">
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-1">Electronics</p>
+                    <a href="details.html" class="font-bold text-slate-800 hover:text-indigo-600 transition line-clamp-1 block mb-2">Ergonomic Studio Microphone</a>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-xl font-extrabold text-slate-900">$120.00</span>
+                        <a href="cart.html" class="p-2.5 bg-indigo-50 group-hover:bg-indigo-600 text-indigo-600 group-hover:text-white rounded-lg transition">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 text-sm mt-auto border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <span class="text-white font-bold text-lg flex items-center gap-2">
+                        <i class="fa-solid fa-bag-shopping text-indigo-500"></i> ShopSphere
+                    </span>
+                    <p class="text-slate-400 leading-relaxed">Your ultimate destination for quality items crafted to match your modern life needs.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="products.html" class="hover:text-white transition">All Products</a></li>
+                        <li><a href="search.html" class="hover:text-white transition">Search Catalog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Customer Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shipping Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Stay Connected</h4>
+                    <div class="flex gap-4 text-lg">
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-6 text-center text-xs text-slate-500">
+                &copy; 2026 ShopSphere Inc. All rights reserved. Built with pure HTML & CSS layout.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
